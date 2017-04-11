@@ -23,10 +23,10 @@ On the new years eve of 2017, an indie artist Imogean Heap released her song on 
 
 In 2021, they sought successful mergers with multinational technology companies like IBM and online streaming services like Spotify, Pandora, Jango. By June 2021, Liron and Liron owned a repository of over 400,000,000,000 sounds from people around the world. 
 
-== Smart Contract Guidelines for Artists ==
+### Smart Contract Guidelines for Artists
 Liron and Liron recently published a set of guidelines for recording Artists to use smart contracts effectively and efficiently. Since Block chain removes the physical layers between the money and the artists, it adds some technical layers which, not every artist/musician may be able to understand fully. So, the published guidelines act as a 'how to' and 'ELI5' guide for the newly acquainted people. 
 
-== Smart Contract Guidelines for Audience and Listeners ==
+### Smart Contract Guidelines for Audience and Listeners
 Liron and Liron also published guidelines to make the recievers of the music (audiences, listeners, collaborative musicians) aware about the laws/clauses governing the smart contracts. This not only helps the recievers understand what they are purchasing, but also they can effeciently support the artist to what he is worth
 
 == See Also ==
