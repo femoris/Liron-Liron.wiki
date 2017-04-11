@@ -2,7 +2,7 @@
 * Procuring at least one audio asset from Liron and Liron Audio Repository (LIRAA)
 * Recording music/part of music while under the tenure of digital contract between Liron and Liron and the artist/group of artists
 
-### Effect ==
+### Effect
 This disallows the artist to :
 *1. Sell the composed music on his own Ethereum exchange network 
 *2. Perform/Share the mixed/composed/generated/made music publicly (like concerts or club gigs) without prior permission from LIRAA. 
