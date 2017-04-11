@@ -1,0 +1,24 @@
+<strong>Clause for Migration</strong>describes the conditions and consequences of a situation wherein an artist 
+* Leaves the contracts during the service term
+* Service Term ends
+* Migrates to different currency within the same contract
+* Migrates/Expands/Reduces to a larger/smaller geographical/web locations/domains
+
+== Leaves the contract during the service term ==
+In such scenarios, the financial balance rests with the Liron and Liron Media Distribution Services. The service is withdrawan with all the blocks redirecting to the company while the audio assets remain in the repository of the company. 
+
+The shared assets of the composed/mixed/generated audio which are owned by the artists other than the quitting artist get the share as per the their signed contract.
+
+== Service Term ends ==
+When the service ends, the audio assets are co-owned by the artist and Liron & Liron Media Distribution Services. The revenue generated is offered as Royalty to the artist which constitutes proportionately to 
+assets used but at a reduced margin of 30%.
+
+== Migrates to different currency ==
+In such scenario, when the signing servicing company remains the same, that is, Liron and Liron Media Distribution Services, the artist have to pay a charge for migration, defined as Migration Charges; which are proportional to the migrating-to currency. They are in constant flux.
+
+== Migrates/Expands/Reduces to a larger/smaller geographical/web locations/domains ==
+If an artist wants to expand his territory than decided in the signed contract, he/she has to pay one time amount of 5% of the currency value other than the value charge for the territory. This is mentioned in the signing contract.
+
+
+
+
