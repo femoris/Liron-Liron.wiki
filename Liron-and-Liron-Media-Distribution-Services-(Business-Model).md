@@ -1,0 +1,1 @@
+Here, I wish to explain the business model 
