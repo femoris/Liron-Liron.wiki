@@ -6,6 +6,15 @@ This diegetic prototype intends to take speculate the status of Music Industry i
 
 To compliment to this wiki of laws, events, people and companies of future history, I have also made a legal contract between the company Liron & Liron and one recording artist to show what will be the interaction stage for musicians regarding payments for his art when there are lots of people making music (some or the other kind) on this planet. 
 
+List of Artefacts:
+1. Legal Contract drafted around the predicted clauses in this wiki
+2. Pricing Document decided around the prediction in this wiki
+3. Service design document
+* Business Model Canvas
+* Information Diagram
+4. Interface design (tentative)
+
+
 
 <strong>Liron & Liron Distribution Services</strong>
 
