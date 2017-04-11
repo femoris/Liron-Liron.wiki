@@ -1,0 +1,6 @@
+An <strong>Artist</strong> is a person, group of persons, computer program, artificial intelligence who are capable of generating, composing, making or performing music or audio at a personal or public level is considered as an artist. 
+
+* <strong>People who make music<strong>, play an instrument of any kind, utilise sounds to accompany and acomplish their tasks, use electronic hardware/software, utilise anyform of data to generate music on their own are eligible to be considered an artist
+* <strong>Group of people</strong> who make music, play an instrument of any kind, utilise sounds to accompany and acomplish their tasks, use electronic hardware/software, utilise anyform of data to generate music on their own are eligible to be considered an artist
+* <strong>Computer programs and mechanical machines</strong> that make music, play an instrument of any kind, utilise sounds to accompany and acomplish their tasks, use electronic hardware/software, utilise anyform of data to generate music on their own are eligible to be considered an artist
+* <strong>Artificially Intelligent systems</strong> generating audio or music that makes music by utilising any form of data is eligible to be considered an artist
