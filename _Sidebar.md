@@ -7,4 +7,5 @@
 * [Clause of Territorial Limits of Asset Distribution](https://github.com/femoris/Liron-Liron/wiki/Clause-of-Territorial-Limits-of-Asset-Distribution)
 * [Clause on Term](https://github.com/femoris/Liron-Liron/wiki/Clause-on-Term)
 * [Clause on Secondary Income](https://github.com/femoris/Liron-Liron/wiki/Clause-on-Secondary-Income)
+* [Clause for Migration, Expansion and Royalty](https://github.com/femoris/Liron-Liron/wiki/Clause-for-Migration,-Expansion-and-Royalty)
 4. [Liron and Liron Media Distribution Services (Business Model)](https://github.com/femoris/Liron-Liron/wiki/Liron-and-Liron-Media-Distribution-Services-(Business-Model))
