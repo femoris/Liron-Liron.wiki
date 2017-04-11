@@ -4,6 +4,6 @@
 
 ### Effect
 This disallows the artist to :
-*1. Sell the composed music on his own Ethereum exchange network 
-*2. Perform/Share the mixed/composed/generated/made music publicly (like concerts or club gigs) without prior permission from LIRAA. 
-*3. Perform/Share the mixed/composed/generated/made music on Radio Stations without prior permission from LIRAA.
+* Sell the composed music on his own Ethereum exchange network 
+* Perform/Share the mixed/composed/generated/made music publicly (like concerts or club gigs) without prior permission from LIRAA. 
+* Perform/Share the mixed/composed/generated/made music on Radio Stations without prior permission from LIRAA.
